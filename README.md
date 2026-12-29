@@ -80,4 +80,4 @@ npx wrangler pages dev . --port 8788
 
 ## 许可证
 
-本项目采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE）许可证。
+本项目采用 [MITNC-1.1](LICENSE)（MIT + No Capture，source-available，非 OSI 开源）许可证。
